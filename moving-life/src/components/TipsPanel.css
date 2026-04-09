@@ -1,0 +1,86 @@
+.tips-panel {
+  background: #fff;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  border: 1px solid #f0f0f0;
+}
+
+.tips-panel__section-title {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 12px;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.tips-panel__section-title--alert {
+  background: #fff4e0;
+  color: #b37800;
+}
+
+.tips-panel__section-title--good {
+  background: #e6faf3;
+  color: #00956d;
+  margin-top: 16px;
+}
+
+.tip-row {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f5f5f5;
+  animation: fadeUp 0.4s ease both;
+}
+
+.tip-row:last-child { border-bottom: none; padding-bottom: 0; }
+
+.tip-row__left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding-top: 2px;
+}
+
+.tip-row__icon { font-size: 16px; line-height: 1; }
+
+.tip-row__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tip-row__body { flex: 1; }
+
+.tip-row__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.tip-row__metric {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.tip-row__badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.tip-row__text {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
